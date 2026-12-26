@@ -6,14 +6,10 @@
    builds need Ubuntu 22.04 or 24.04 (or LG's `devcontainer`), the webOS NDK
    and the `ares-cli` tools. The package is developed with `flutter-webos`
    3.47.9 and webOS NDK 11.4.0.
-2. Clone `astraplay` and `astraplay_vast` next to this repository. The example
-   depends on them by path (`../../astraplay` and `../../astraplay_vast`), and
-   `flutter pub get` resolves the example too:
+2. Clone this repository. `flutter pub get` resolves the example too:
 
    ```sh
    git clone https://github.com/astraplay-dev/astraplay_webos
-   git clone https://github.com/astraplay-dev/astraplay
-   git clone https://github.com/astraplay-dev/astraplay_vast
    cd astraplay_webos && flutter pub get
    ```
 

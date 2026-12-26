@@ -7,13 +7,10 @@ starts in [`lib/main.dart`](https://github.com/astraplay-dev/astraplay_webos/blo
 ## Run it
 
 The controls come from [`astraplay`](https://pub.dev/packages/astraplay) and the ad breaks
-from [`astraplay_vast`](https://pub.dev/packages/astraplay_vast). The example takes both from
-folders next to this repository (`../../astraplay` and `../../astraplay_vast`):
+from [`astraplay_vast`](https://pub.dev/packages/astraplay_vast).
 
 ```sh
 git clone https://github.com/astraplay-dev/astraplay_webos
-git clone https://github.com/astraplay-dev/astraplay
-git clone https://github.com/astraplay-dev/astraplay_vast
 cd astraplay_webos/example
 flutter-webos run -d <device>
 ```

@@ -12,16 +12,18 @@ packages:
   astraplay:
     dependency: "direct main"
     description:
-      path: "../../astraplay"
-      relative: true
-    source: path
+      name: astraplay
+      sha256: "1fe55c958afe52e5dc511a79af3c283ed60597cd15c0c000187bda641f4bf49b"
+      url: "https://pub.dev"
+    source: hosted
     version: "0.1.0"
   astraplay_vast:
     dependency: "direct main"
     description:
-      path: "../../astraplay_vast"
-      relative: true
-    source: path
+      name: astraplay_vast
+      sha256: aaf929b70cac2d9335f90f70ff2a9395d718b45d05756e2b1a36ad048119e208
+      url: "https://pub.dev"
+    source: hosted
     version: "0.1.0"
   astraplay_webos:
     dependency: "direct main"
