@@ -194,7 +194,7 @@ This package draws no controls. [`astraplay`](https://pub.dev/packages/astraplay
 overlay for the D-pad and the Magic Remote, with a settings menu, and it handles Back and
 the other remote keys. It works with the same `VideoPlayerController`.
 
-<a href="https://github.com/astraplay-dev/astraplay"><img src="https://raw.githubusercontent.com/astraplay-dev/astraplay/assets/0.1.0/hero.gif" width="720" alt="The astraplay controls over a film: a remote moves the focus through the progress bar and the buttons."></a>
+<a href="https://github.com/astraplay-dev/astraplay"><img src="https://raw.githubusercontent.com/astraplay-dev/astraplay/assets/0.1.0/hero.avif" width="720" alt="The astraplay controls over a film: a remote moves the focus through the progress bar and the buttons."></a>
 
 The astraplay controls, recorded in a desktop browser.
 Footage: [Sintel](https://durian.blender.org), © Blender Foundation, CC BY 3.0, cropped, cut and slowed down.
