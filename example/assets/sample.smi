@@ -1,0 +1,20 @@
+<SAMI>
+<HEAD>
+<TITLE>astraplay_webos example</TITLE>
+<STYLE TYPE="text/css">
+<!--
+P { text-align: center; }
+.ENCC { Name: English; lang: en-US; SAMIType: CC; }
+-->
+</STYLE>
+</HEAD>
+<BODY>
+<SYNC Start=0><P Class=ENCC>SMI file: second 0
+<SYNC Start=5000><P Class=ENCC>SMI file: second 5
+<SYNC Start=10000><P Class=ENCC>SMI file: second 10
+<SYNC Start=15000><P Class=ENCC>SMI file: second 15
+<SYNC Start=20000><P Class=ENCC>SMI file: second 20
+<SYNC Start=25000><P Class=ENCC>SMI file: second 25
+<SYNC Start=30000><P Class=ENCC>SMI file: 30 seconds and later
+</BODY>
+</SAMI>

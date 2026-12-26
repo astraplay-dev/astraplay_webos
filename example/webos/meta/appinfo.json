@@ -1,0 +1,22 @@
+{
+    "id": "dev.astraplaywebos.example",
+    "version": "1.0.0",
+    "vendor": "astraplay_webos",
+    "type": "native",
+    "main": "astraplay_webos_example",
+    "title": "astraplay_webos example",
+    "icon": "icon.png",
+    "iconColor": "#ffffff",
+    "largeIcon": "icon.png",
+    "handlesRelaunch": true,
+    "visible": true,
+    "defaultWindowType": "card",
+    "trustLevel": "default",
+    "locationHint": "none",
+    "noSplashOnLaunch": true,
+    "spinnerOnLaunch": false,
+    "transparent": true,
+    "uiRevision": 2,
+    "disableBackHistoryAPI": true,
+    "requiredACG": []
+}

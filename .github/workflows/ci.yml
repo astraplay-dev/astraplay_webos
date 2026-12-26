@@ -1,0 +1,46 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  dart:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: astraplay_webos
+    steps:
+      # The example depends on ../../astraplay and ../../astraplay_vast, so all
+      # three repositories are checked out next to each other.
+      - uses: actions/checkout@v4
+        with:
+          path: astraplay_webos
+      - uses: actions/checkout@v4
+        with:
+          repository: astraplay-dev/astraplay
+          path: astraplay
+      - uses: actions/checkout@v4
+        with:
+          repository: astraplay-dev/astraplay_vast
+          path: astraplay_vast
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          # Pinned to the release line the package is developed with. The
+          # package's minimum is Flutter 3.44 (Dart 3.12).
+          flutter-version: 3.47.x
+      - run: flutter pub get
+      - run: dart format --output=none --set-exit-if-changed .
+      - run: flutter analyze lib test example/lib example/test
+      - run: flutter test
+      - run: flutter test
+        working-directory: astraplay_webos/example
+      - run: dart pub publish --dry-run
+  # The real C++ code against stand-ins for LG's libraries, on the runner. It is
+  # not built for a TV here: that needs LG's SDK and NDK.
+  native:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y clang pkg-config libglib2.0-dev
+      - run: webos/test/run.sh

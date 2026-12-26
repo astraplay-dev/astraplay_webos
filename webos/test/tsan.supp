@@ -1,0 +1,4 @@
+# GLib allocates a static GRWLock on first use and publishes it with an atomic TSan cannot see (libglib is not instrumented).
+race:g_rw_lock_reader_lock
+# GLib resizes a GMainContext array inside g_source_attach(), under its own lock, which TSan cannot see either. The plugin never calls g_realloc.
+race:g_realloc
