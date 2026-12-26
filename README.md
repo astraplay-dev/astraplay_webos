@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/astraplay-dev/astraplay_webos/assets/0.1.0/logo.png" width="240" alt="AstraPlay">
+
 # astraplay_webos
 
 Unofficial. Not affiliated with or endorsed by LG Electronics. webOS is a trademark of LG Electronics.
