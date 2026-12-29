@@ -1,6 +1,6 @@
 import 'dart:ui';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/rendering.dart';
 
 /// A widget that creates a transparent hole in the Flutter UI.
@@ -54,7 +54,7 @@ class _HoleLayer extends Layer {
     final PictureRecorder recorder = PictureRecorder();
     final Canvas canvas = Canvas(recorder);
     final Paint paint = Paint();
-    paint.color = Colors.transparent;
+    paint.color = const Color(0x00000000);
     paint.blendMode = BlendMode.src;
     canvas.drawRect(rect, paint);
     return recorder.endRecording();
