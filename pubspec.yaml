@@ -1,6 +1,6 @@
 name: astraplay_webos
 description: Video player for Flutter on LG webOS TV. Drop-in video_player backend with DRM, audio and subtitle tracks, and mute.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/astraplay-dev/astraplay_webos
 issue_tracker: https://github.com/astraplay-dev/astraplay_webos/issues
 topics: [video, webos, tv, drm, player]
@@ -23,6 +23,9 @@ dev_dependencies:
   pigeon: ^18.0.0
 
 flutter:
+  # The notice of the code this package builds on, for the app's licence page.
+  licenses:
+    - LICENSE-UPSTREAM
   plugin:
     implements: video_player
     platforms:

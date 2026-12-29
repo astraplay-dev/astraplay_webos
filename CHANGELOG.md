@@ -1,3 +1,12 @@
+## 0.1.1
+
+### Changed
+
+- The plugin no longer imports Flutter's Material library.
+- `LICENSE` has the standard BSD-3-Clause text, so that tools recognise it. The
+  licence itself is the same. The original notice of LG Electronics and The Flutter
+  Authors is in `LICENSE-UPSTREAM`, and apps show it on their licence page.
+
 ## 0.1.0
 
 First release: a `video_player` backend for LG webOS TVs, with a native C++ player.

@@ -5,6 +5,7 @@ https://github.com/lg-flutter-webos/plugins `packages/video_player_drm` at commi
 `0afa85ed5003290fd37214a12c9b709964fef369` (2026-12-16).
 
 Licence: BSD-3-Clause. Copyright (c) 2023 LG Electronics, Inc.; Copyright (c) 2013 The Flutter Authors.
+The upstream notice is in `LICENSE-UPSTREAM`, word for word.
 
 `lib/src/stream_audio.dart` is adapted from upstream pull request #13 (same licence).
 

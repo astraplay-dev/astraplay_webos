@@ -228,5 +228,8 @@ See [`CONTRIBUTING.md`](https://github.com/astraplay-dev/astraplay_webos/blob/ma
 
 ## Licence
 
-BSD-3-Clause, with LG Electronics and The Flutter Authors credited in
+BSD-3-Clause, see
 [`LICENSE`](https://github.com/astraplay-dev/astraplay_webos/blob/main/LICENSE).
+Parts come from LG Electronics and The Flutter Authors under the same licence. Their
+original notice is in
+[`LICENSE-UPSTREAM`](https://github.com/astraplay-dev/astraplay_webos/blob/main/LICENSE-UPSTREAM).
